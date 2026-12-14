@@ -1,4 +1,4 @@
-<img src="./profile-header.svg" width="100%" alt="Minwoo Kim — Medical IT · AI · Software" />
+<img src="./assets/terminal-profile.svg" width="100%" alt="Minwoo Kim — Terminal Developer Profile" />
 
 ## 👋 안녕하세요! 
 
@@ -14,6 +14,7 @@
 | 🩺 [MedMap](https://github.com/minu2246/MedMap) | 환자가 말한 증상과 그 변화를 기록해 진료 전 요약으로 정리하는 앱 (캡스톤 디자인). 폰 안에서 음성 인식·증상 정리·AI 모델이 동작 | TypeScript, React, Capacitor, whisper.cpp, KoELECTRA | 진행 중 |
 | 🥬 [NeighborFridge](https://github.com/minu2246/NeighborFridge) | 남는 식재료를 이웃과 나누는 위치 기반 C2C 앱 (창업 동아리). 포장지 사진으로 소비기한 자동 입력 | Expo, NestJS, PostgreSQL/PostGIS, PaddleOCR | 진행 중 |
 | 🔬 [MelanoScan](https://github.com/minu2246/MelanoScan) | 피부 병변 사진 AI 분석과 크기 변화 추적 Android 앱. 외부 데이터(ISIC 2018)로 재평가 | Kotlin, TensorFlow Lite, EfficientNetV2-S, YOLO | 종료 |
+| ☀️ [Sunlight & Wind 3D](https://github.com/minu2246/sunlight-wind-3d) | 주소 기반 일조·환기 추천을 목표로 하는 3D 앱. 건물 GeoJSON, 창문 배치, 태양 위치 및 직사광 차폐 판정 프로토타입 구현 | JavaScript, Node.js, GeoJSON | 진행 중 |
 
 ### 💡 관심 분야
 
