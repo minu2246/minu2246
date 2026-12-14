@@ -48,21 +48,21 @@
       <a href="https://music.youtube.com/watch?v=uzS3WG6__G4"><img src="https://i.ytimg.com/vi/uzS3WG6__G4/hqdefault.jpg" width="220" alt="Pink + White thumbnail"/></a><br/>
       <b>Pink + White</b><br/>
       <sub>Frank Ocean</sub><br/><br/>
-      <a href="https://music.youtube.com/watch?v=uzS3WG6__G4"><img src="https://img.shields.io/badge/LISTEN%20ON%20YOUTUBE%20MUSIC-173D35?style=for-the-badge&amp;logo=youtubemusic&amp;logoColor=67E8B5" alt="Listen on YouTube Music" /></a>
+      <a href="https://music.youtube.com/watch?v=uzS3WG6__G4"><img src="./assets/music-button.svg" width="190" alt="Listen on YouTube Music" /></a>
     </td>
     <td align="center" width="33%">
       <sub><b>CODING SOUNDTRACK</b></sub><br/><br/>
       <a href="https://music.youtube.com/watch?v=61TwnE78z18"><img src="https://i.ytimg.com/vi/61TwnE78z18/hqdefault.jpg" width="220" alt="Dreaming thumbnail"/></a><br/>
       <b>Dreaming</b><br/>
       <sub>FreeTEMPO</sub><br/><br/>
-      <a href="https://music.youtube.com/watch?v=61TwnE78z18"><img src="https://img.shields.io/badge/LISTEN%20ON%20YOUTUBE%20MUSIC-173D35?style=for-the-badge&amp;logo=youtubemusic&amp;logoColor=67E8B5" alt="Listen on YouTube Music" /></a>
+      <a href="https://music.youtube.com/watch?v=61TwnE78z18"><img src="./assets/music-button.svg" width="190" alt="Listen on YouTube Music" /></a>
     </td>
     <td align="center" width="33%">
       <sub><b>ON REPEAT LATELY</b></sub><br/><br/>
       <a href="https://music.youtube.com/watch?v=uto7z_YEuaM"><img src="https://i.ytimg.com/vi/uto7z_YEuaM/hqdefault.jpg" width="220" alt="i walk this earth all by myself thumbnail"/></a><br/>
       <b>i walk this earth all by myself</b><br/>
       <sub>EKKSTACY</sub><br/><br/>
-      <a href="https://music.youtube.com/watch?v=uto7z_YEuaM"><img src="https://img.shields.io/badge/LISTEN%20ON%20YOUTUBE%20MUSIC-173D35?style=for-the-badge&amp;logo=youtubemusic&amp;logoColor=67E8B5" alt="Listen on YouTube Music" /></a>
+      <a href="https://music.youtube.com/watch?v=uto7z_YEuaM"><img src="./assets/music-button.svg" width="190" alt="Listen on YouTube Music" /></a>
     </td>
   </tr>
 </table>
