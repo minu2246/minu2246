@@ -1,4 +1,6 @@
-<img src="./assets/terminal-profile-gray.svg" width="100%" alt="Minwoo Kim — Terminal Developer Profile" />
+<a href="https://minu2246.github.io/"><img src="./assets/terminal-profile-gray.svg" width="100%" alt="Minwoo Kim — Terminal Developer Profile" /></a>
+
+<p align="center"><a href="https://minu2246.github.io/"><img src="https://img.shields.io/badge/Portfolio-minu2246.github.io-2b2f36?style=flat-square&logo=githubpages&logoColor=white" alt="Portfolio" /></a></p>
 
 ### <img src="./assets/section-00-gray.svg" width="100%" alt="안녕하세요!" />
 
