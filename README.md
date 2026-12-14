@@ -1,3 +1,5 @@
+<img src="./profile-header.svg" width="100%" alt="Minwoo Kim — Medical IT · AI · Software" />
+
 ## 👋 안녕하세요! 
 
 의료IT공학과에 재학 중인 김민우입니다. 헬스케어 AI, 의료 데이터, 모바일 앱 개발에 관심이 있습니다.
