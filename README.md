@@ -1,13 +1,13 @@
-<img src="./assets/terminal-profile-white.svg" width="100%" alt="Minwoo Kim — Terminal Developer Profile" />
+<img src="./assets/terminal-profile-gray.svg" width="100%" alt="Minwoo Kim — Terminal Developer Profile" />
 
-### <img src="./assets/section-00-white.svg" width="100%" alt="안녕하세요!" />
+### <img src="./assets/section-00-gray.svg" width="100%" alt="안녕하세요!" />
 
 의료IT공학과에 재학 중인 김민우입니다. 헬스케어 AI, 의료 데이터, 모바일 앱 개발에 관심이 있습니다.
 아이디어에서 끝내지 않고 **데이터를 확인하고, 직접 구현하고, 결과를 검증하는 과정**에 집중합니다.
 
 🌐 포트폴리오: [minu2246.github.io](https://minu2246.github.io)
 
-### <img src="./assets/section-01-white.svg" width="100%" alt="프로젝트" />
+### <img src="./assets/section-01-gray.svg" width="100%" alt="프로젝트" />
 
 | 프로젝트 | 내용 | 기술 | 상태 |
 |---|---|---|---|
@@ -16,11 +16,11 @@
 | 🔬 [![MelanoScan](https://img.shields.io/badge/MelanoScan-30363D?style=flat-square&logo=github&logoColor=white)](https://github.com/minu2246/MelanoScan) | 피부 병변 사진 AI 분석과 크기 변화 추적 Android 앱. 외부 데이터(ISIC 2018)로 재평가 | `Kotlin` · `TensorFlow Lite` · `EfficientNetV2-S` · `YOLO` | ![종료](https://img.shields.io/badge/COMPLETED-30363D?style=flat-square) |
 | ☀️ [![Sunlight & Wind 3D](https://img.shields.io/badge/Sunlight%20%26%20Wind%203D-30363D?style=flat-square&logo=github&logoColor=white)](https://github.com/minu2246/sunlight-wind-3d) | 주소 기반 일조·환기 추천을 목표로 하는 3D 앱. 건물 GeoJSON, 창문 배치, 태양 위치 및 직사광 차폐 판정 프로토타입 구현 | `JavaScript` · `Node.js` · `GeoJSON` | ![진행 중](https://img.shields.io/badge/IN_PROGRESS-30363D?style=flat-square) |
 
-### <img src="./assets/section-02-white.svg" width="100%" alt="관심 분야" />
+### <img src="./assets/section-02-gray.svg" width="100%" alt="관심 분야" />
 
 의료IT · 헬스케어 AI · 의료 데이터 · 컴퓨터 비전 · 음성 인식(STT) · Android·모바일 앱
 
-### <img src="./assets/section-03-white.svg" width="100%" alt="주로 쓰는 기술" />
+### <img src="./assets/section-03-gray.svg" width="100%" alt="주로 쓰는 기술" />
 
 | 분야 | 기술 |
 |---|---|
@@ -30,17 +30,17 @@
 | `AI & Data` | ![PyTorch](https://img.shields.io/badge/PyTorch-30363D?style=flat-square&logo=pytorch&logoColor=white) ![TensorFlow Lite](https://img.shields.io/badge/TensorFlow%20Lite-30363D?style=flat-square&logo=tensorflow&logoColor=white) ![Whisper](https://img.shields.io/badge/Whisper-30363D?style=flat-square) ![YOLO](https://img.shields.io/badge/YOLO-30363D?style=flat-square) |
 | `Tools & Testing` | ![Git](https://img.shields.io/badge/Git-30363D?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-30363D?style=flat-square&logo=githubactions&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-30363D?style=flat-square&logo=docker&logoColor=white) |
 
-### <img src="./assets/section-04-white.svg" width="100%" alt="GitHub Stats" />
+### <img src="./assets/section-04-gray.svg" width="100%" alt="GitHub Stats" />
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=minu2246&amp;show_icons=true&amp;theme=default&amp;bg_color=FFFFFF&amp;title_color=20252B&amp;text_color=30363D&amp;icon_color=626972&amp;border_color=C5C9CF" alt="Minwoo Kim’s GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=minu2246&amp;show_icons=true&amp;theme=default&amp;bg_color=25282C&amp;title_color=DCE0E5&amp;text_color=C3C8CE&amp;icon_color=A5ABB3&amp;border_color=555B63" alt="Minwoo Kim’s GitHub Stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=minu2246&amp;layout=compact&amp;langs_count=10&amp;theme=default&amp;bg_color=FFFFFF&amp;title_color=20252B&amp;text_color=30363D&amp;icon_color=626972&amp;border_color=C5C9CF&amp;custom_title=Languages%20Used%20(By%20File%20Size)&amp;card_width=400" alt="Languages Used (By File Size)" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=minu2246&amp;layout=compact&amp;langs_count=10&amp;theme=default&amp;bg_color=25282C&amp;title_color=DCE0E5&amp;text_color=C3C8CE&amp;icon_color=A5ABB3&amp;border_color=555B63&amp;custom_title=Languages%20Used%20(By%20File%20Size)&amp;card_width=400" alt="Languages Used (By File Size)" />
 </p>
 
-### <img src="./assets/section-05-white.svg" width="100%" alt="Music & Coding" />
+### <img src="./assets/section-05-gray.svg" width="100%" alt="Music & Coding" />
 
 <table>
   <tr>
@@ -49,21 +49,21 @@
       <a href="https://music.youtube.com/watch?v=uzS3WG6__G4"><img src="https://i.ytimg.com/vi/uzS3WG6__G4/hqdefault.jpg" width="220" alt="Pink + White thumbnail"/></a><br/>
       <b>Pink + White</b><br/>
       <sub>Frank Ocean</sub><br/><br/>
-      <a href="https://music.youtube.com/watch?v=uzS3WG6__G4"><img src="./assets/music-button-white.svg" width="190" alt="Listen on YouTube Music" /></a>
+      <a href="https://music.youtube.com/watch?v=uzS3WG6__G4"><img src="./assets/music-button-gray.svg" width="190" alt="Listen on YouTube Music" /></a>
     </td>
     <td align="center" width="33%">
       <sub><b>CODING SOUNDTRACK</b></sub><br/><br/>
       <a href="https://music.youtube.com/watch?v=61TwnE78z18"><img src="https://i.ytimg.com/vi/61TwnE78z18/hqdefault.jpg" width="220" alt="Dreaming thumbnail"/></a><br/>
       <b>Dreaming</b><br/>
       <sub>FreeTEMPO</sub><br/><br/>
-      <a href="https://music.youtube.com/watch?v=61TwnE78z18"><img src="./assets/music-button-white.svg" width="190" alt="Listen on YouTube Music" /></a>
+      <a href="https://music.youtube.com/watch?v=61TwnE78z18"><img src="./assets/music-button-gray.svg" width="190" alt="Listen on YouTube Music" /></a>
     </td>
     <td align="center" width="33%">
       <sub><b>ON REPEAT LATELY</b></sub><br/><br/>
       <a href="https://music.youtube.com/watch?v=uto7z_YEuaM"><img src="https://i.ytimg.com/vi/uto7z_YEuaM/hqdefault.jpg" width="220" alt="i walk this earth all by myself thumbnail"/></a><br/>
       <b>i walk this earth all by myself</b><br/>
       <sub>EKKSTACY</sub><br/><br/>
-      <a href="https://music.youtube.com/watch?v=uto7z_YEuaM"><img src="./assets/music-button-white.svg" width="190" alt="Listen on YouTube Music" /></a>
+      <a href="https://music.youtube.com/watch?v=uto7z_YEuaM"><img src="./assets/music-button-gray.svg" width="190" alt="Listen on YouTube Music" /></a>
     </td>
   </tr>
 </table>
