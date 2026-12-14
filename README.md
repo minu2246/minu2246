@@ -42,6 +42,10 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=minu2246&amp;layout=compact&amp;langs_count=10&amp;theme=default&amp;bg_color=25282C&amp;title_color=DCE0E5&amp;text_color=C3C8CE&amp;icon_color=A5ABB3&amp;border_color=555B63&amp;custom_title=Languages%20Used%20(By%20File%20Size)&amp;card_width=400" alt="Languages Used (By File Size)" />
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/minu2246/minu2246/output/pacman-contribution-graph-dark.svg" width="100%" alt="Pac-Man contribution graph" />
+</p>
+
 ### <img src="./assets/section-05-gray.svg" width="100%" alt="Music & Coding" />
 
 <table>
