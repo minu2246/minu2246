@@ -35,3 +35,7 @@
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=minu2246&amp;show_icons=true&amp;theme=gotham" alt="Minwoo Kim’s GitHub Stats" />
 </p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=minu2246&amp;layout=compact&amp;langs_count=10&amp;theme=gotham&amp;custom_title=Languages%20Used%20(By%20File%20Size)&amp;card_width=400" alt="Languages Used (By File Size)" />
+</p>
